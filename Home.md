@@ -7,4 +7,4 @@ For a list of all asset codes (Character names for each model folder, e.g., Luff
 uProject installation instructions (uProject for advanced Blueprint modding and creating custom game assets): https://github.com/narknon/OnePieceOdysseyModding/wiki/uProject-Installation
 
 
-(Blueprint Modding Tutorial)[wiki/Mod-Loader-Mod-Creation] (Creating Blueprint Mods for the OPO Mod Loader) 
+[Blueprint Modding Tutorial](wiki/Mod-Loader-Mod-Creation) (Creating Blueprint Mods for the OPO Mod Loader) 
